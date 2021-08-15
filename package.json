@@ -1,0 +1,38 @@
+{
+  "name": "deliverymuch",
+  "version": "1.0.0",
+  "description": "Backend Challenge Delivery Much - Mercadinho de Seu Ze",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "cross-env NODE_CONFIG_DIR=src/config nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexdannielll/deliveryMuch.git"
+  },
+  "keywords": [
+    "challenge"
+  ],
+  "author": "Daniel Adauto",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.19.0",
+    "config": "^2.0.0",
+    "consign": "^0.1.6",
+    "cross-env": "^5.2.0",
+    "csv-parser": "^3.0.0",
+    "express": "^4.17.1",
+    "http-status-codes": "^1.3.0",
+    "nodemon": "^2.0.6",
+    "pg": "^8.5.1",
+    "sequelize": "^5.22.3",
+    "uuid": "^8.3.2",
+    "uuidv4": "^6.2.6",
+    "validator": "^13.5.2"
+  },
+  "bugs": {
+    "url": "https://github.com/alexdannielll/deliveryMuch/issues"
+  },
+  "homepage": "https://github.com/alexdannielll/deliveryMuch#readme"
+}
