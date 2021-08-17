@@ -25,7 +25,7 @@ module.exports = {
                     model.nameLength = validator.isLength(data.products[i].name, {min: 1, max: 100});
                     data.products[i].name = data.products[i].name.replace(/(\s)+/g,' ').trim();
                     model.nameNotEmpty = !validator.isEmpty(data.products[i].name);
-                    model.nameIsAlphaNum = validator.isAlphanumeric(data.products[i].name);
+                    //model.nameIsAlphaNum = validator.isAlphanumeric(data.products[i].name);
                 } else {
                     model.nameNotNull = false;
                 }

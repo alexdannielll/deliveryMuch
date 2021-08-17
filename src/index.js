@@ -5,6 +5,9 @@ const db = require('./models');
 const populate = require('./populate');
 const config = require('./config');
 
+// Consumindo as mensagens de alteração de estoque de produtos - RabbitMQ Consumer
+//const consumer = require('./consumerStock');
+
 db.sequelize 
     .authenticate()
     .then(async () => {
@@ -14,7 +17,7 @@ db.sequelize
         //await db.sequelize.drop();
 
         // Populando o banco de dados com o populate
-        //await populate.prod();
+        await populate.prod();
 
         // Configurando Express
         app.use(express.json());

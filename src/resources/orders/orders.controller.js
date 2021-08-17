@@ -72,7 +72,7 @@ exports.create = async (req, res) => {
             for (let i = 0; i < products.length; i++) {
 
                 let findProduct = await Product.findOne({ where: { name: products[i].name } });
-
+                
                 if (findProduct) {
                     if (findProduct.quantity > 0) {
                         if (findProduct.quantity >= products[i].quantity) {
